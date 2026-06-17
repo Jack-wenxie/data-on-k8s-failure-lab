@@ -1,0 +1,81 @@
+﻿{
+    "project":  "data-on-k8s-failure-lab",
+    "cluster_name":  "dp-failure-lab-day1",
+    "namespace":  "dp-failure-lab",
+    "pinned_image":  "kindest/node:v1.36.1-dp-pin",
+    "recovery_image":  "registry.k8s.io/pause:3.10",
+    "failure_mode":  "unschedulable-node-selector",
+    "expected_failure_reason":  "Unschedulable",
+    "required_evidence":  [
+                              "kind cluster create/delete",
+                              "pinned images manifest",
+                              "failure injection",
+                              "detection log",
+                              "recovery runbook",
+                              "verify.ps1",
+                              "RCA",
+                              "SLO"
+                          ],
+    "files":  [
+                  {
+                      "path":  "README.md",
+                      "sha256":  "67c7cd622318b71b2b5fb90ac4dce10658c72dfb14c4d430c96bc1b60d63c6f6"
+                  },
+                  {
+                      "path":  "EVIDENCE_MATRIX.md",
+                      "sha256":  "547c1b4a994d92beeb7b5bba73101972ef6d08efa6ddde45d7c778e56555ec92"
+                  },
+                  {
+                      "path":  "scripts/verify.ps1",
+                      "sha256":  "70a553047c3c4b4da10645433347eb4baa8d3d89a18c769f6252b35aaeb8dd26"
+                  },
+                  {
+                      "path":  "manifests/kind-config.yaml",
+                      "sha256":  "e6e61938dbf0179c3f0a7e97a525d24d11fad2624d6df9520da1de6ba212a38c"
+                  },
+                  {
+                      "path":  "manifests/namespace.yaml",
+                      "sha256":  "1674deb7fd0610f80d43f2b02da934eb5a23374a2ffcab7bf507bfcf286969e9"
+                  },
+                  {
+                      "path":  "manifests/failure-unschedulable-pod.yaml",
+                      "sha256":  "3e81fed10769b2e608d4440e665d32c0ac8df0fb8a4e8281bfa68cbc0ce9d39a"
+                  },
+                  {
+                      "path":  "manifests/recovery-pod.yaml",
+                      "sha256":  "b60047449dcf3abbcb9934c05309f158fb79a7e44f3e7bf46473c516a6923af6"
+                  },
+                  {
+                      "path":  "tests/golden/expected.json",
+                      "sha256":  "3e927882ed5aa081411ebc77d6bffc4e113d8433a9bb9419675c8c9d03c79157"
+                  },
+                  {
+                      "path":  "docs/recovery-runbook.md",
+                      "sha256":  "225484f92a0a6d6a377a98336a89bd7c241d2e4fc702a19c04576cca17d43296"
+                  },
+                  {
+                      "path":  "docs/rca.md",
+                      "sha256":  "a1e06ce072a619c5152c8961f16999868f712bcf03365ebc88fa4091a523f987"
+                  },
+                  {
+                      "path":  "docs/slo.md",
+                      "sha256":  "adb6c4400d7a8f2822be94e70a35defa3c35476a250d30563112e7d5e548f18f"
+                  },
+                  {
+                      "path":  "docs/adr/0001-day1-kind-failure-lab.md",
+                      "sha256":  "97620144a6cdcac7ddd25eb8d71b0a32bd0b9974d55cb72eaa1b404e8a5bf53e"
+                  },
+                  {
+                      "path":  "dataset-cards/k8s-failure-lab-dataset-card.md",
+                      "sha256":  "589738713955a06d426901fe2440f8a51a79a0224b507656291cb82c24afd515"
+                  },
+                  {
+                      "path":  "eval-cards/k8s-failure-lab-eval-card.md",
+                      "sha256":  "6a8ea6e12558e25900309582c09d8590e70cf851dd2eab5814beb83c79b6a606"
+                  },
+                  {
+                      "path":  "results/pinned-images-manifest.json",
+                      "sha256":  "744932e547574af6aa8df36d53f2d2ef62f4f030006eeaa0794ece0a007124d5"
+                  }
+              ]
+}

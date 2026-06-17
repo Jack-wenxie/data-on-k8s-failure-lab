@@ -1,0 +1,13 @@
+{
+  "cluster_name": "dp-failure-lab-day1",
+  "namespace": "dp-failure-lab",
+  "pinned_image": "kindest/node:v1.36.1-dp-pin",
+  "recovery_image": "registry.k8s.io/pause:3.10",
+  "failure_mode": "unschedulable-node-selector",
+  "expected_failure_reason": "Unschedulable",
+  "expected_failure_condition": "PodScheduled=False",
+  "expected_recovery_pod": "dp-recovered",
+  "expected_detection": true,
+  "expected_recovery": true,
+  "expected_cleanup": true
+}

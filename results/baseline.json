@@ -1,0 +1,24 @@
+﻿{
+    "cluster_name":  "dp-failure-lab-day1",
+    "namespace":  "dp-failure-lab",
+    "pinned_image":  "kindest/node:v1.36.1-dp-pin",
+    "recovery_image":  "registry.k8s.io/pause:3.10",
+    "failure_mode":  "unschedulable-node-selector",
+    "failure_detected":  true,
+    "failure_reason":  "Unschedulable",
+    "failure_condition":  "PodScheduled=False",
+    "detection_seconds":  2.358,
+    "recovery_ready":  true,
+    "recovery_pod":  "dp-recovered",
+    "recovery_seconds":  1.692,
+    "cleanup_pass":  true,
+    "slo":  {
+                "detection_seconds_max":  60,
+                "recovery_seconds_max":  120
+            },
+    "logs":  {
+                 "detection":  "benchmarks/raw/detection-log.md",
+                 "recovery":  "benchmarks/raw/recovery-log.txt",
+                 "run":  "benchmarks/raw/verification-log.txt"
+             }
+}

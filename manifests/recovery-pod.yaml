@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: dp-recovered
+  namespace: dp-failure-lab
+  labels:
+    app.kubernetes.io/name: data-on-k8s-failure-lab
+    failure-lab.example.com/recovery-check: local-pinned-image
+spec:
+  restartPolicy: Never
+  containers:
+    - name: pause
+      image: registry.k8s.io/pause:3.10
+      imagePullPolicy: IfNotPresent
